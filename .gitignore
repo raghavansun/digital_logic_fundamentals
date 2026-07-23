@@ -1,0 +1,22 @@
+# Vivado generated files
+.Xil/
+.cache/
+.gen/
+.hw/
+.ip_user_files/
+.runs/
+.sim/
+
+# Logs
+*.jou
+*.log
+*.str
+
+# Temporary files
+*.tmp
+*.backup
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
